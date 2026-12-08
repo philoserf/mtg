@@ -8,6 +8,6 @@ lastmod: 2026-12-08
 
 I'm Mark Ayers, and Paper Magic is where I write about Magic: The Gathering as it is played at a table, with cards in hand: the game's history, its formats and rules, and what a player coming back to it needs to know.
 
-It lives apart from [philoserf.com](https://philoserf.com/), where I write essays on everything else, because the game has its own readers. Someone here for Magic shouldn't have to wade through essays on civilization to find it, and a reader there for the essays shouldn't find their feed filling with decklists and rules changes. Each site stays about one thing.
+It lives apart from [philoserf.com](https://philoserf.com/), where I write essays on everything else, because the game has its own readers. Someone here for Magic shouldn't have to wade through essays on civilization to find it, and a reader there for the essays shouldn't find their feed filling with decklists and rules changes. Each site stays about one thing, which is why Classic Traveller has its own too: [A Referee's Notebook](https://traveller.philoserf.com/).
 
 The easiest way to reach me: [mark@philoserf.com](mailto:mark@philoserf.com)
