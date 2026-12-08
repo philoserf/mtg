@@ -1,7 +1,7 @@
 ---
 title: What a Magic The Gathering Booster Pack holds for play
 description: A Nauctis Booster Pack holds fourteen cards, and one of them is a basic land nobody needs. What do the other thirteen give a drafter, and how many rares can one pack hold?
-date: 2027-01-19
+date: 2027-01-26
 ---
 
 From Nauctis: The Sunken Realm (February 5, 2027), the pack you draft, play sealed with, and open at a prerelease is the Booster Pack. Here is what it holds as game pieces: how many cards, at what rarity, and what that means for building a deck.

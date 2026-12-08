@@ -1,7 +1,7 @@
 ---
 title: What a Magic The Gathering Play Booster held for play
 description: For nearly three years, from Murders at Karlov Manor to Reality Fracture, the draft pack was the Play Booster. What did its fourteen cards hold, and how often did a rare turn up beyond the one it promised?
-date: 2027-01-26
+date: 2027-02-02
 ---
 
 From Murders at Karlov Manor (February 9, 2024) through Reality Fracture (October 2, 2026), the pack you drafted, played sealed with, and opened at a prerelease was the Play Booster. Here is what it held as game pieces: how many cards, at what rarity, and what that meant for building a deck.

@@ -1,7 +1,7 @@
 ---
 title: "Getting started with Magic in 2027: constructed and draft"
 description: Covers where to play (local stores, Foundations), constructed formats and current Standard rotation, draft basics, and which sets to draft or buy into first.
-date: 2027-01-05
+date: 2027-01-12
 ---
 
 This is where to start with Magic: The Gathering outside Commander, as of January 2027. It covers only Magic's own worlds and leaves out the crossover (Universes Beyond) sets.

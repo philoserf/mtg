@@ -1,7 +1,7 @@
 ---
 title: "The mathematics underlying Magic: The Gathering"
 description: Build a sound 60-card deck with 24 lands and you will still miss your fourth land drop in more than a third of your games. Nothing went wrong. What else is the arithmetic deciding?
-date: 2026-12-15
+date: 2026-12-22
 ---
 
 Build a sound 60-card deck with 24 lands, shuffle it well, and play first. In more than a third of your games you will miss your fourth land drop on turn four. Nothing went wrong. That miss is built into the arithmetic of the deck.
