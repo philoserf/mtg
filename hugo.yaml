@@ -18,10 +18,11 @@ params:
   since: 2026
   description: "Notes on Magic: The Gathering played with cards on a table: its history, its formats, and how to come back to it."
   email: "mark@philoserf.com"
-  # The motto, set as flavor text: home page and About page. Kaya's line on
-  # Talisman of Hierarchy, quoted under Wizards' Fan Content Policy.
-  motto: "You’ll never get to the top if you don’t know who’s already there."
-  mottoBy: "Kaya"
+  # The motto, set as flavor text: home page and About page. Knotvine Mystic's
+  # flavor text (Conflux), which names no speaker, so mottoBy names the card.
+  # Quoted under Wizards' Fan Content Policy.
+  motto: "The elves of Naya were the last to acknowledge the massive shift of mana in their world."
+  mottoBy: "Knotvine Mystic"
   # Warm-paper background hexes; must match --background-color in assets/css/style.css
   themeColor:
     light: "#efe6d2"
