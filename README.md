@@ -32,4 +32,4 @@ Posts are dated Thursdays and go live on their date: the Worker's Thursday 09:00
 
 ## License
 
-Code under the [MIT License](LICENSE); writing under [CC BY-NC-SA 4.0](CONTENT-LICENSE.md).
+Code under the [MIT License](LICENSE); writing dedicated to the public domain under [CC0 1.0](CONTENT-LICENSE.md), as Wizards of the Coast's Fan Content Policy asks. See [DISCLAIMER.md](DISCLAIMER.md) for Wizards' notice.

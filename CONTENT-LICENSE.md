@@ -1,17 +1,13 @@
 # Content License
 
-This section applies only to written content and media assets; it does not
-apply to source code, templates, or configuration files.
+This applies only to written content and media assets; it does not apply to
+source code, templates, or configuration files, which are under the MIT
+License in `LICENSE`.
 
-© 2023–2026 Mark Ayers.
+Mark Ayers has dedicated the site's own writing to the public domain under
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/), as
+Wizards of the Coast's Fan Content Policy asks of fan content: anyone may
+share and use it without asking and without giving credit.
 
-Licensed under
-[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-
-You are free to share and adapt the content under the following terms:
-
-- **Attribution** — Give appropriate credit and link to the license.
-- **NonCommercial** — Do not use the material for commercial purposes.
-- **ShareAlike** — Distribute adaptations under the same license.
-
-For questions about permissions, please contact the author.
+The Magic: The Gathering material the writing discusses belongs to Wizards of
+the Coast and is not covered by this dedication. See `DISCLAIMER.md`.

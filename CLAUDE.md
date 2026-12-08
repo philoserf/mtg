@@ -6,7 +6,9 @@ Hugo source for mtg.philoserf.com (Paper Magic). Started from `philoserf/sandbox
 
 ## Content
 
-`content/posts/` is output of the vault's `.scripts/publish.py` (`sync --site mtg`), one-way from the Obsidian vault. Never edit a post here: the next sync overwrites it, and a post with no vault note behind it is removed. `content/_index.md` and `content/about.md` are written here by hand.
+`content/posts/` is output of the vault's `.scripts/publish.py` (`sync --site mtg`), one-way from the Obsidian vault. Never edit a post here: the next sync overwrites it, and a post with no vault note behind it is removed. `content/_index.md`, `content/about.md`, and `content/disclaimer.md` are written here by hand.
+
+`DISCLAIMER.md` holds the one copy of Wizards' Fan Content notice, word for word from the [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). The Disclaimer page renders the whole file through the `disclaimer` shortcode, and the footer prints its quoted line on every page. Never reword the quoted line. The policy also asks that fan content be free to share and use without credit, so the site's writing is CC0, not the CC BY-NC-SA of `philoserf/site`.
 
 ## Commands
 

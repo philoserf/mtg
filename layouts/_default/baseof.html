@@ -69,7 +69,9 @@
   </header>
   <main id="main" class="{{ block "main-class" . }}prose{{ end }}">{{ block "main" . }}{{ end }}</main>
   <footer>
-    <p>&copy; {{ with .Site.Params.since }}{{ . }}&ndash;{{ end }}{{ now.Format "2006" }} {{ .Site.Params.author }} &middot; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a>{{ with .Site.Home.OutputFormats.Get "RSS" }} &middot; <a href="{{ .Permalink }}">RSS</a>{{ end }}</p>
+    <p>{{ .Site.Params.author }} &middot; <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license">CC0</a>{{ with .Site.Home.OutputFormats.Get "RSS" }} &middot; <a href="{{ .Permalink }}">RSS</a>{{ end }} &middot; <a href="{{ "disclaimer/" | relURL }}">Disclaimer</a></p>
+    {{- /* Wizards' Fan Content notice, from the quoted line in DISCLAIMER.md */}}
+    {{ with findRESubmatch `(?m)^> (.+)$` (readFile "DISCLAIMER.md") 1 }}<p class="fan-notice">{{ index (index . 0) 1 }}</p>{{ end }}
   </footer>
 </body>
 </html>

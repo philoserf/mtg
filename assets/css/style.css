@@ -1088,3 +1088,11 @@ article > .article-head {
 .article-head h1 {
   font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem); /* 28 → 36 */
 }
+
+/* Wizards' Fan Content notice: present on every page, quiet in the footer */
+.fan-notice {
+  max-width: 42rem;
+  margin: 0.4rem auto 0;
+  font-size: 0.7rem;
+  line-height: 1.45;
+}
