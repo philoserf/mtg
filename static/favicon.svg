@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- A card, drawn: black frame, parchment face, five flat color dots. No game art. -->
+  <rect x="17" y="4" width="66" height="92" rx="8" fill="#1b1712"/>
+  <rect x="22" y="9" width="56" height="82" rx="4" fill="#f6efdf"/>
+  <g stroke="#1b1712" stroke-width="1.5">
+    <circle cx="50" cy="31" r="7" fill="#f4ecc2"/>
+    <circle cx="65.2" cy="42" r="7" fill="#1d6fa8"/>
+    <circle cx="59.4" cy="60" r="7" fill="#3a332c"/>
+    <circle cx="40.6" cy="60" r="7" fill="#c7372a"/>
+    <circle cx="34.8" cy="42" r="7" fill="#237a46"/>
+  </g>
+</svg>

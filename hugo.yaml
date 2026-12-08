@@ -1,0 +1,78 @@
+baseURL: https://mtg.philoserf.com/
+locale: en-us
+title: Paper Magic
+# Date-only front matter is midnight here, not UTC, so a queued post goes live
+# on its own date rather than the evening before. Shared with site: it is the
+# release mechanism.
+timeZone: America/Detroit
+enableGitInfo: true
+# A hand-set lastmod beats the git date: structural pages set lastmod when their
+# content changes, while posts omit it and fall back to the last commit.
+frontmatter:
+  lastmod: [lastmod, ":git", date, publishDate]
+enableRobotsTXT: true
+taxonomies: {} # intentionally empty to disable tags and categories
+
+params:
+  author: "Mark Ayers"
+  since: 2026
+  description: "Notes on Magic: The Gathering played with cards on a table: its history, its formats, and how to come back to it."
+  email: "mark@philoserf.com"
+  # The motto, set as flavor text: home page and About page. Kaya's line on
+  # Talisman of Hierarchy, quoted under Wizards' Fan Content Policy.
+  motto: "You’ll never get to the top if you don’t know who’s already there."
+  mottoBy: "Kaya"
+  # Warm-paper background hexes; must match --background-color in assets/css/style.css
+  themeColor:
+    light: "#efe6d2"
+    dark: "#17140f"
+
+  home:
+    headline: "Magic, played on paper"
+    startHereIntro: "Where to begin if you are coming back to the game."
+    # No featured or startHere lists yet: index.html features the newest post
+    # and leaves out Start here until startHere names posts that exist.
+
+  social:
+    github: "https://github.com/philoserf"
+    mastodon: "https://pkm.social/@philoserf"
+    bluesky: "https://bsky.app/profile/philoserf.com"
+
+menus:
+  main:
+    - name: About
+      pageRef: /about
+      weight: 10
+      params:
+        description: Who writes this site
+    - name: Posts
+      pageRef: /posts
+      weight: 40
+      params:
+        description: Index of all posts
+        llmsSection: writing
+
+mediaTypes:
+  application/manifest+json:
+    suffixes: [webmanifest]
+
+outputFormats:
+  llms:
+    name: llms
+    mediaType: text/plain
+    baseName: llms
+    isPlainText: true
+    notAlternative: true
+  manifest:
+    name: manifest
+    mediaType: application/manifest+json
+    baseName: site
+    isPlainText: true
+    notAlternative: true
+
+outputs:
+  home:
+    - html
+    - rss
+    - llms
+    - manifest
