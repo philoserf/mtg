@@ -1,7 +1,7 @@
 ---
 title: Buying Magic cards in 2027
 description: "Covers which Magic sets and products to buy for constructed, draft, and learning the game as of January 2027: the sets that survive the rotation, Nauctis's lineup at MSRP, and singles versus sealed product."
-date: 2027-01-12
+date: 2027-01-19
 ---
 
 This is what to buy for constructed and draft, as of January 2027. It covers only Magic's own worlds and leaves out the crossover (Universes Beyond) sets. For the formats themselves, see [Getting started with Magic in 2027 constructed and draft](/posts/getting-started-with-magic-in-2027-constructed-and-draft/).
