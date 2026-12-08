@@ -25,4 +25,4 @@ All commands use Task (Taskfile.yml). Run `task` or `task help` to see available
 
 ## Deployment
 
-A Cloudflare Worker at `mtg.philoserf.com`, deployed by Workers Builds on every push to `main`. `wrangler.jsonc`'s `build.command` is the whole build; it fetches full history first because Workers Builds clones shallow. A Thursday cron runs `worker.js`, which POSTs the deploy hook (secret `DEPLOY_HOOK`) so future-dated posts go live.
+A Cloudflare Worker at `mtg.philoserf.com`, deployed by Workers Builds on every push to `main`. `wrangler.jsonc`'s `build.command` is the whole build; it fetches full history first because Workers Builds clones shallow. A daily cron runs `worker.js`, which POSTs the deploy hook (secret `DEPLOY_HOOK`) so future-dated posts go live.
