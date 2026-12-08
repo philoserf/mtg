@@ -18,8 +18,10 @@ params:
   since: 2026
   description: "Notes on Magic: The Gathering played with cards on a table: its history, its formats, and how to come back to it."
   email: "mark@philoserf.com"
-  # The Latin motto, shared with philoserf.com: home page and About page.
-  motto: "COGITA·DISCE·NECTE·FARE"
+  # The motto, set as flavor text: home page and About page. Kaya's line on
+  # Talisman of Hierarchy, quoted under Wizards' Fan Content Policy.
+  motto: "You’ll never get to the top if you don’t know who’s already there."
+  mottoBy: "Kaya"
   # Warm-paper background hexes; must match --background-color in assets/css/style.css
   themeColor:
     light: "#efe6d2"

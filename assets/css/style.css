@@ -386,16 +386,15 @@ article {
 
 /* --- Utilities --- */
 
-.latin-motto {
+.flavor-motto {
   font-family: var(--font-serif);
   text-align: center;
   color: var(--text-muted);
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   margin: 2.4rem 0;
 }
 
-.latin-motto p {
-  letter-spacing: 0.05em;
+.flavor-motto p {
   margin-bottom: 0;
 }
 
@@ -699,8 +698,17 @@ footer a:hover {
 
 .motto p {
   margin: 0;
-  letter-spacing: 0.15em;
-  font-size: 0.9rem;
+  font-size: 1.1rem;
+}
+
+/* Flavor text: the line in italics, its speaker set flush beneath */
+.motto-line {
+  font-style: italic;
+}
+
+.motto-by {
+  margin-top: 0.3rem;
+  font-size: 0.95em;
 }
 
 .archive {

@@ -1,6 +1,6 @@
-{{- /* The Latin motto, sourced from params.motto so the home page and the
-     latin-motto shortcode share one copy. The reminder, if set, sits below it. */ -}}
-<p>{{ site.Params.motto }}</p>
-{{- with site.Params.reminder }}
-<p>{{ . }}</p>
+{{- /* The motto, sourced from params.motto so the home page and the motto
+     shortcode share one copy. Set as flavor text: the line, then who said it. */ -}}
+<p class="motto-line">{{ site.Params.motto }}</p>
+{{- with site.Params.mottoBy }}
+<p class="motto-by">&mdash;{{ . }}</p>
 {{- end }}
