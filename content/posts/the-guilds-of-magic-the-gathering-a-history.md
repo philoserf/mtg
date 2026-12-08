@@ -1,7 +1,7 @@
 ---
 title: "The guilds of Magic: The Gathering, a history"
 description: Before 2005, a Magic player with a black-green deck played black-green. After 2005, that player could be Golgari. How did ten color pairs become ten institutions, and what happens when institutions outlive their purpose?
-date: 2027-03-01
+date: 2026-12-29
 ---
 
 Before 2005, a Magic player who sleeved up black and green played a black-green deck. After 2005, that player could be Golgari. The ten guilds of Ravnica, introduced that year, turned the game's five-color philosophy into ten recognizable institutions, each with its own ideology, politics, look, mechanics, and preferred way to win. It was one of the most consequential ideas in the game's history.
