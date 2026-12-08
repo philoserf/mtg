@@ -30,8 +30,10 @@ params:
   home:
     headline: "Magic, played on paper"
     startHereIntro: "Where to begin if you are coming back to the game."
-    # No featured or startHere lists yet: index.html features the newest post
-    # and leaves out Start here until startHere names posts that exist.
+    featured:
+      - pageRef: /posts/magic-the-gathering-grows-richer-but-harder-to-navigate
+    # No startHere list yet: index.html leaves out Start here until
+    # startHere names posts that exist.
 
   social:
     github: "https://github.com/philoserf"

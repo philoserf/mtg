@@ -6,11 +6,11 @@ date: 2026-12-08
 
 Sit down at a Magic table today and the first question isn't "what's in your deck?" but "what are we playing?" The game that once had a handful of ways to play now has dozens: competitive and casual, two-player and multiplayer, current and historical, official and invented by players.
 
-Four distinctions sort most of them. In _Constructed_, you build a deck in advance from cards you own. In _Limited_, you build one at the event from cards you open or draft. _Multiplayer_ formats change how many players sit down and how they relate. _Variants_ change the rules, the deckbuilding requirements, or the structure of play. Wizards of the Coast maintains some formats; independent player communities create and govern others.
+Four distinctions sort most of them, and the community-made and retired formats cut across all four. In _Constructed_, you build a deck in advance from cards you own. In _Limited_, you build one at the event from cards you open or draft. _Multiplayer_ formats change how many players sit down and how they relate. _Variants_ change the rules, the deckbuilding requirements, or the structure of play. Wizards of the Coast maintains some formats; independent player communities create and govern others.
 
 ## Traditional Constructed
 
-These formats descend from conventional 60-card Magic. Most require a deck of at least 60 cards, allow a sideboard of up to 15, and cap each card other than basic lands at four copies. Each keeps its own card pool and banned list.
+These formats descend from conventional Magic. Most require a deck of at least 60 cards, allow a sideboard of up to 15, and cap each card other than basic lands at four copies. Each keeps its own card pool and banned list.
 
 | Format   | Card pool                                 | Rotation |
 | -------- | ----------------------------------------- | -------- |
@@ -59,7 +59,7 @@ Commander has changed how Magic is played socially. Where traditional Magic is m
 
 A Commander deck has 100 cards, one of them the commander, usually a legendary creature, though some cards explicitly allow other types. The commander's color identity limits what the deck can include, and apart from basic lands and named exceptions, every card is a single copy. Players start at 40 life. The commander starts in the command zone and can be cast from there again and again, for a higher cost each time.
 
-Commander rewards other things than duels do: table politics and negotiation, expressive deckbuilding, decks built around a theme or a character, tangled interactions among several players, games that become stories, and social agreements about power and expectations. Commander is the clearest sign of Magic moving toward shared social experience, even though everyone at the table is still trying to win.
+Commander rewards what duels don't: table politics and negotiation, expressive deckbuilding, decks built around a theme or a character, tangled interactions among several players, games that become stories, and social agreements about power and expectations. Commander is the clearest sign of Magic moving toward shared social experience, even though everyone at the table is still trying to win.
 
 #### Commander brackets
 
@@ -121,7 +121,7 @@ Three teammates share one pool, traditionally twelve packs, and build three deck
 
 ### Commander Draft
 
-Commander Draft joins Limited picking to Commander deckbuilding. Players draft cards, choose commanders, and build 60-card decks, helped by dedicated Commander draft sets whose rules and cards make this practical. It keeps Commander's multiplayer table and makes building the deck a matter of adapting.
+Commander Draft joins Limited picking to Commander deckbuilding. Players draft cards, choose commanders, and build 60-card decks, helped by dedicated Commander draft sets whose rules and cards make this practical. It keeps Commander's multiplayer table and makes building the deck a matter of adapting to whatever the draft brings.
 
 ### Conspiracy Draft
 
@@ -211,7 +211,7 @@ Pauper Commander joins Commander's multiplayer singleton structure to a rarity l
 
 ### Peasant
 
-Peasant is a rarity-limited Constructed format: commons plus a small allowance of uncommons. The allowance varies by ruleset, though five is a familiar number. In strategy, it sits between Pauper and unrestricted Constructed.
+Peasant is a rarity-limited Constructed format: commons plus a small allowance of uncommons. The allowance varies by ruleset, though five is a familiar number. Strategically, it sits between Pauper and unrestricted Constructed.
 
 ### Artisan
 
@@ -260,7 +260,7 @@ Frontier was a community-built nonrotating format starting with Magic 2015. It d
 
 ## Choosing where to return
 
-For someone who started in the middle of the Urza block, with cards on the table reaching back to Exodus, played through Classic Sixth Edition and Mercadian Masques, came back during Theros, and is returning now, four formats stand out.
+If you started in the middle of the Urza block, with cards on the table reaching back to Exodus, played through Classic Sixth Edition and Mercadian Masques, came back during Theros, and are returning now, four formats stand out.
 
 ### Premodern: recover the game you knew
 
