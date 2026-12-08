@@ -1,7 +1,7 @@
 ---
 title: How Wizards of the Coast organizes Magic's creation
 description: A Magic set you open this year began about three years ago and passed through more hands than most players imagine. Who are they, and can an institution that large keep the freedom to invent?
-date: 2027-03-08
+date: 2027-03-02
 ---
 
 A Magic set you open this year began about three years ago, and it passed through more hands on the way than most players imagine. The organization inside Wizards of the Coast that makes Magic looks like a game studio, a publishing house, a software shop, and a research lab at once.

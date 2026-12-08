@@ -1,7 +1,7 @@
 ---
 title: How to build a sealed deck for prerelease
 description: A prerelease hands you six Booster Packs and a foil rare, and nobody passes you anything. What do you build from 84 cards you didn't choose?
-date: 2027-01-26
+date: 2027-02-09
 ---
 
 Every prerelease plays sealed: you build a deck from the packs you open. Sealed shares a deck shape with booster draft but none of the drafting: you get the cards you get, and the skill is all in the build.

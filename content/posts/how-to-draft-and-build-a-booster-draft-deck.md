@@ -1,7 +1,7 @@
 ---
 title: How to draft and build a booster draft deck
 description: Eight players, three packs each, and 42 picks. The deck you end with is shaped long before you sit down to build it. What are you drafting toward?
-date: 2027-01-21
+date: 2027-02-02
 ---
 
 How to play a booster draft and build the deck it leads to. The principles hold from set to set; each set's archetypes change the details. For where draft sits among the formats, see [An overview of Magic The Gathering's formats](/posts/an-overview-of-magic-the-gatherings-formats/).
