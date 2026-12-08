@@ -26,12 +26,11 @@
 {{ define "main" }}
   <article>
     <header class="article-head">
-      {{ if eq .Section "posts" }}<p class="eyebrow">Post</p>{{ else }}{{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}{{ end }}
+      {{/* Name bar, then type line, as on a card */}}
       <h1>{{ .Title }}</h1>
+      {{ if eq .Section "posts" }}<p class="eyebrow">Post{{ if not .Date.IsZero }} &mdash; <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ end }}</p>{{ else }}{{ with .Params.eyebrow }}<p class="eyebrow">{{ . }}</p>{{ end }}{{ end }}
       {{ with .Description }}<p class="deck">{{ . }}</p>{{ end }}
-      {{ if eq .Section "posts" }}
-        {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>{{ end }}
-      {{ else if and .Params.showUpdated (not .Lastmod.IsZero) }}
+      {{ if and (ne .Section "posts") .Params.showUpdated (not .Lastmod.IsZero) }}
         {{/* Structural pages have no publish date; Hugo's date falls back to lastmod, so opt in to an "Updated" line instead */}}
         <time datetime="{{ .Lastmod.Format "2006-01-02" }}">Updated {{ .Lastmod.Format "January 2, 2006" }}</time>
       {{ end }}

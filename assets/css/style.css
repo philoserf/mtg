@@ -1,24 +1,37 @@
 /* ============================================================
-   philoserf — Alpine theme
-   Base styles first, then page components (home, archive, article).
+   Paper Magic — card-table theme
+   Base styles first, then page components (home, archive, article),
+   then the card frames at the end. Text, color, and frame geometry
+   only: no game art, no mana symbols, no licensed fonts.
    The header wordmark is rendered by baseof.html from .Site.Title.
    ============================================================ */
 
 /* --- Tokens --- */
 
 :root {
-  /* Color — alpine: snow, slate, and denim. The background hexes are
-     mirrored outside CSS via params.themeColor in hugo.yaml (theme-color
-     metas, webmanifest) — keep them in sync when retinting. */
-  --primary-color: #455a76;
+  /* Color — a card's text box: parchment, ink, and a black border. The
+     background hexes are mirrored outside CSS via params.themeColor in
+     hugo.yaml (theme-color metas, webmanifest) — keep them in sync when
+     retinting. */
+  --primary-color: #8b2f1c;
   /* Hover shifts away from the resting link color: darker on the light
      scheme, brighter on the dark one — named by role, not lightness */
-  --link-hover: #344458;
-  --text-color: #354a54;
-  --text-muted: #4f636c;
-  --background-color: #dfe7eb;
-  --surface-color: #d2dfe8;
-  --border-color: #bcd2e3;
+  --link-hover: #5f1f12;
+  --text-color: #1f1a14;
+  --text-muted: #574a3a;
+  --background-color: #efe6d2;
+  --surface-color: #e6dabf;
+  --border-color: #cdbb94;
+  /* The card: its frame, its face, and the bars that carry name and type */
+  --frame-color: #1b1712;
+  --card-face: #f6efdf;
+  --bar-color: #e3d4b0;
+  /* The five colors, as flat color only */
+  --mana-w: #f4ecc2;
+  --mana-u: #1d6fa8;
+  --mana-b: #3a332c;
+  --mana-r: #c7372a;
+  --mana-g: #237a46;
 
   /* Font stacks — platform-native */
   --font-sans:
@@ -44,13 +57,18 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --primary-color: #88b2d8;
-    --link-hover: #acc9e4;
-    --text-color: #dfe7eb;
-    --text-muted: #a4adb2;
-    --background-color: #1c272d;
-    --surface-color: #27373f;
-    --border-color: #324750;
+    /* The table at night: felt-dark wood, parchment ink, gold links */
+    --primary-color: #e2ad5c;
+    --link-hover: #f2c886;
+    --text-color: #ece3cf;
+    --text-muted: #b5a78b;
+    --background-color: #17140f;
+    --surface-color: #221d16;
+    --border-color: #3d3428;
+    --frame-color: #060504;
+    --card-face: #221d16;
+    --bar-color: #2f281e;
+    --mana-b: #8d8172;
   }
 }
 
@@ -890,4 +908,175 @@ article > .article-head {
   .archive-row {
     grid-template-columns: 1.6rem 1fr;
   }
+}
+
+/* ============================================================
+   Card frames
+   A featured post, a Start here entry, and a post's header are drawn
+   as cards: a black border with rounded corners, a name bar, and a
+   type line. The five-color bar runs under the site header.
+   ============================================================ */
+
+header:not(.article-head) {
+  position: relative;
+  border-bottom: none;
+}
+
+header:not(.article-head)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  border-radius: 3px;
+  background: linear-gradient(
+    to right,
+    var(--mana-w) 0 20%,
+    var(--mana-u) 20% 40%,
+    var(--mana-b) 40% 60%,
+    var(--mana-r) 60% 80%,
+    var(--mana-g) 80% 100%
+  );
+  box-shadow: 0 0 0 1px var(--border-color);
+}
+
+.wordmark {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: none;
+  font-variant: small-caps;
+  font-size: 1.15rem;
+}
+
+.nav-link {
+  font-family: var(--font-serif);
+  font-variant: small-caps;
+  text-transform: none;
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+}
+
+/* The type line: small caps, a little heavier than body text */
+.eyebrow {
+  font-family: var(--font-serif);
+  font-variant: small-caps;
+  text-transform: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-color);
+}
+
+.featured,
+.start-grid article,
+article > .article-head {
+  border: 7px solid var(--frame-color);
+  border-radius: 16px;
+  background: var(--card-face);
+  box-shadow:
+    inset 0 0 0 1px var(--border-color),
+    0 2px 6px rgb(0 0 0 / 0.18);
+}
+
+.featured {
+  padding: 0.7rem 0.7rem 1.4rem;
+  border-top: 7px solid var(--frame-color);
+}
+
+.featured-stack .featured:nth-child(n + 2) {
+  border-top-width: 7px;
+  border-top-color: var(--frame-color);
+}
+
+/* Name bar and type line: rounded bars across the top of the card */
+.featured h2,
+.article-head h1 {
+  margin: 0;
+  padding: 0.35rem 0.8rem;
+  background: var(--bar-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  letter-spacing: 0;
+}
+
+.featured .eyebrow,
+.article-head .eyebrow {
+  margin: 0.55rem 0 1rem;
+  padding: 0.15rem 0.8rem;
+  background: var(--bar-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+/* The featured card carries its type line below the name, as a card does */
+.featured {
+  display: flex;
+  flex-direction: column;
+}
+
+.featured .eyebrow {
+  order: 1;
+}
+
+.featured h2 {
+  order: 0;
+}
+
+.featured > p:not(.eyebrow),
+.featured .meta {
+  order: 2;
+  padding: 0 0.8rem;
+}
+
+article > .article-head {
+  padding: 0.7rem 0.7rem 0.4rem;
+}
+
+.article-head .deck,
+.article-head time {
+  padding: 0 0.8rem;
+}
+
+.article-head .deck {
+  font-style: italic;
+}
+
+.start-grid article {
+  padding: 0.8rem 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Flavor text: an italic quotation set off by a hairline, no bar */
+.content blockquote {
+  border-left: none;
+  border-top: 1px solid var(--border-color);
+  padding: 0.6rem 1.25rem 0;
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.content blockquote em {
+  font-style: normal;
+}
+
+.article-head .eyebrow time {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: none;
+  color: inherit;
+}
+
+/* A card's name line is modest; the stack's headline sizes are for open layout */
+.featured h2,
+.featured-stack .featured:nth-child(n + 2) h2 {
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  line-height: 1.25;
+}
+
+.article-head h1 {
+  font-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem); /* 28 → 36 */
 }

@@ -22,8 +22,8 @@ params:
   motto: "COGITA·DISCE·NECTE·FARE"
   # Warm-paper background hexes; must match --background-color in assets/css/style.css
   themeColor:
-    light: "#dfe7eb"
-    dark: "#1c272d"
+    light: "#efe6d2"
+    dark: "#17140f"
 
   home:
     headline: "Magic, played on paper"
