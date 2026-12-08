@@ -10,7 +10,7 @@ Layouts, styles, Taskfile, and the Workers build come from [philoserf/sandbox](h
 
 - `baseURL`, the title, and the identity params in `hugo.yaml` (real, not placeholder)
 - No vCard, and no Now, Uses, or books pages: About and Posts only
-- The Worker's `name` and route in `wrangler.jsonc`, and a Thursday cron
+- The Worker's `name` and route in `wrangler.jsonc`, and a daily cron
 - `index.html` leaves out Start here until `params.home.startHere` names posts
 - `bunfig.toml` excludes `content/posts/`, as `site` does
 
@@ -28,7 +28,7 @@ task deploy  # build and deploy by hand; pushes to main deploy on their own
 
 ## Publishing
 
-Posts are dated Thursdays and go live on their date: the Worker's Thursday 09:00 UTC cron POSTs its deploy hook (the secret `DEPLOY_HOOK`), which rebuilds the site so a future-dated post appears.
+Posts are dated Tuesdays, or another day when a piece needs it, and go live on their date: the Worker's daily 09:00 UTC cron POSTs its deploy hook (the secret `DEPLOY_HOOK`), which rebuilds the site so a future-dated post appears.
 
 ### Cloudflare settings
 
@@ -38,7 +38,7 @@ Posts are dated Thursdays and go live on their date: the Worker's Thursday 09:00
 - **Production branch** `main`, deploy command `bunx wrangler deploy`.
 - **Non-production branches** on, deploy command `bunx wrangler versions upload`. They build and validate and report as the "Workers Builds: mtg" check on GitHub, but get no preview URL: `preview_urls` is off.
 - **Build variable** `HUGO_VERSION=latest` on both.
-- **Deploy hook** "Thursday rebuild" on `main`. Its URL is the Worker secret `DEPLOY_HOOK`, which `worker.js` POSTs on the cron. To replace it, create a hook under Settings → Builds → Deploy Hooks, pipe its URL to `bunx wrangler secret put DEPLOY_HOOK`, and delete the old hook.
+- **Deploy hook** "Daily rebuild" on `main`. Its URL is the Worker secret `DEPLOY_HOOK`, which `worker.js` POSTs on the cron. To replace it, create a hook under Settings → Builds → Deploy Hooks, pipe its URL to `bunx wrangler secret put DEPLOY_HOOK`, and delete the old hook.
 
 The Worker was first created on 2026-12-08 through the Cloudflare API rather than `task deploy`: a placeholder script, then the Builds connection, then a build of `main`, which ran `wrangler deploy` with the account's build token and attached the domain. Either route works; `task deploy` needs a Cloudflare API token in the keychain item `cloudflare-api-token`.
 
