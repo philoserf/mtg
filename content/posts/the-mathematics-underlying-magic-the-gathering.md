@@ -2,6 +2,7 @@
 title: "The mathematics underlying Magic: The Gathering"
 description: Build a sound 60-card deck with 24 lands and you will still miss your fourth land drop in more than a third of your games. Nothing went wrong. What else is the arithmetic deciding?
 date: 2026-11-10
+math: true
 ---
 
 Build a sound 60-card deck with 24 lands, shuffle it well, and play first. In more than a third of your games you will miss your fourth land drop on turn four. Nothing went wrong. That miss is built into the arithmetic of the deck.
@@ -239,7 +240,7 @@ SE=\sqrt{\frac{0.6(0.4)}{100}}
 \approx0.049
 $$
 
-which gives a rough 95% confidence interval of $60\%\pm9.6\%$. That is a wide band, even after 100 matches.
+which gives a rough 95% confidence interval of 60% ± 9.6%. That is a wide band, even after 100 matches.
 
 The assumptions matter as well. Matches against different opponents and archetypes are not identically distributed, and they may not be independent. A deck's record reflects its pilot, its opponents, the metagame, the draws, and the matchups. That is why controlled playtesting and large datasets now matter so much to competitive play and to design. One spectacular win is weak evidence that a deck is good, and one miserable evening is weak evidence that it's broken.
 
