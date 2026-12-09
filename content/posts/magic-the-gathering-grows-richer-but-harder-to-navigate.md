@@ -1,20 +1,20 @@
 ---
 title: "Magic: The Gathering grows richer but harder to navigate"
-description: Most games wait for you. A chess player back after twenty years finds the same pieces on the same board. Magic doesn't wait, and a player who returns three times meets three different games.
+description: Most games wait for you. A chess player back after twenty years finds the same pieces on the same board. Magic doesn't wait, and I have come back to it three times and met three different games.
 date: 2026-12-01
 ---
 
 Most games wait for you. A chess player who returns after twenty years finds the same pieces on the same board; a bridge player may meet new bidding conventions, but never a new deck. Magic: The Gathering does not wait. It keeps rewriting the conditions under which it is played, adding possibilities and changing the meaning of old ones.
 
-A player who started in the middle of the Urza block, with cards on the table reaching back to Exodus, stayed through Mercadian Masques, came back briefly for Theros, and returned again for Foundations has met three different Magics. The first was exuberant and unstable. The second was confident and carefully built, with mechanics and story working together. The third is larger, easier to enter, more fragmented, and more commercial than either. Beneath all three lies the same invention: a game whose players take part in its design by choosing which rules, resources, and interactions to bring to the table.
+I started in the middle of the Urza block, with cards on the table reaching back to Exodus, stayed through Mercadian Masques, came back briefly for Theros, and returned again for Foundations. I have met three different Magics. The first was exuberant and unstable. The second was confident and carefully built, with mechanics and story working together. The third is larger, easier to enter, more fragmented, and more commercial than either. Beneath all three lies the same invention: a game whose players take part in its design by choosing which rules, resources, and interactions to bring to the table.
 
-## The first encounter: Magic discovers what it can become, 1999–2000
+## My first encounter: Magic discovers what it can become, 1999–2000
 
 When Urza's Legacy arrived in February 1999, Magic was five years old. Richard Garfield's game had already outgrown what its makers expected. It had a professional tournament circuit, an international community, and thousands of cards whose interactions were getting hard to predict. Its designers were still working out what they had built.
 
 What set Magic apart was that cards could change the rules that governed other cards. A spell could alter the cost of another spell, rewrite combat, make mana, reach into the library, or change how the game could be won. A conventional game gives players a set of actions to choose from; Magic gives them a language for making new ones. A deck is less a kit of equipment than an argument about how the game ought to work.
 
-A player arriving then met a game already in motion. The oldest cards on the table came from Exodus, which closed the Tempest block in June 1998, and from a time before Magic had the tight thematic structures of later sets. Tempest's mechanics drew on ideas each of its designers had brought separately, and several became lasting parts of Magic's vocabulary.
+When I arrived, I met a game already in motion. The oldest cards on the table came from Exodus, which closed the Tempest block in June 1998, and from a time before Magic had the tight thematic structures of later sets. Tempest's mechanics drew on ideas each of its designers had brought separately, and several became lasting parts of Magic's vocabulary.
 
 Shadow split combat in two. A creature with shadow could block and be blocked only by other shadow creatures, so players managed two battlefields at once. Buyback let an instant or sorcery return to its owner's hand for an extra cost, turning a one-time spell into a renewable one. Exodus's Forbid showed what that meant: it countered a spell, and for two discarded cards it came back to counter the next one. No single cast was dramatic. Repeated turn after turn, it could shut an opponent out of the game.
 
@@ -40,9 +40,9 @@ Competitive Magic was becoming a serious institution at the same time. The Pro T
 
 By the end of the Masques block in 2000, Magic was a competitive discipline, a growing fictional universe, a laboratory for combinatorial design, and a community built on shared knowledge. It was established enough to outlast any one player's departure, and far from finished.
 
-## The first absence: Magic learns to design itself, 2000–2013
+## My first absence: Magic learns to design itself, 2000–2013
 
-Much changed in the thirteen years between Masques and Theros, and a returning player would see the results at once. The designers came to understand their own invention systematically. The biggest shift was from assembling individually interesting mechanics to building coherent environments.
+Much changed in the thirteen years between Masques and Theros, and when I returned I saw the results at once. The designers came to understand their own invention systematically. The biggest shift was from assembling individually interesting mechanics to building coherent environments.
 
 Ravnica: City of Guilds, in 2005, showed the approach. Its ten two-color guilds tied mechanical identity, culture, art, and strategic archetypes together, so that a player entered a world whose institutions and conflicts matched different ways of playing. Magic had always had a color philosophy; the guilds showed how that philosophy could organize an entire set.
 
@@ -52,7 +52,7 @@ Magic also gained formats that grew up in its community. Modern was founded as a
 
 These formats revealed something about Magic's nature: the publisher had built a system flexible enough that players could invent new games inside it. Commander reread Magic through multiplayer politics, legendary characters, singleton decks, and a shared sense of acceptable play. Cube reread Draft by replacing freshly bought boosters with a curated card pool used again and again. Both challenged the idea that official tournament formats and current releases defined the proper way to play. By 2013, Magic was becoming a family of related games whose players shared a rules engine but wanted different things from it.
 
-## The second encounter: Theros and the mature art of Magic, 2013–2014
+## My second encounter: Theros and the mature art of Magic, 2013–2014
 
 Theros, released in September 2013, shows how far Magic had come. Its premise was easy to grasp: a world drawn from Greek mythology, full of gods, heroes, monsters, and mortals caught among them. What would have been hard to imagine in 1999 was how closely the mechanics followed the fiction. The Tempest block's designers found interesting mechanics and fitted them into a story. Theros began with a creative proposition and built mechanics to express it.
 
@@ -68,9 +68,9 @@ In Limited, heroic creatures and their tricks made for hard decisions about timi
 
 Even so, Theros showed a skill that reached well beyond individual cards: its designers knew how to coordinate strategic incentives, mechanical identity, fiction, and art. The world felt authored. The Urza years had invited players into a system whose possibilities were still being found; Theros invited them into one whose possibilities had been arranged on purpose. Neither is simply better. The earlier roughness made discovery thrilling, and Theros's coordination made its mechanics clear and satisfying.
 
-Theros also arrived as the wider culture was shifting. Commander was popular enough for its own products, Cube was spreading, and streaming, strategy writing, and analytical tools were changing how people met the game. Magic no longer had one competitive ladder at its center. A player could choose constructed tournaments, Limited, casual multiplayer, or private environments, and the idea of a single central Magic was starting to dissolve. For someone formed by the Urza-to-Masques years, Theros was familiar and different at once. Lands, mana, creatures, spells, resource management, uncertainty, and interaction were all intact, but the designers now understood far better how to make a compelling environment. The game had grown up.
+Theros also arrived as the wider culture was shifting. Commander was popular enough for its own products, Cube was spreading, and streaming, strategy writing, and analytical tools were changing how people met the game. Magic no longer had one competitive ladder at its center. A player could choose constructed tournaments, Limited, casual multiplayer, or private environments, and the idea of a single central Magic was starting to dissolve. For me, formed by the Urza-to-Masques years, Theros was familiar and different at once. Lands, mana, creatures, spells, resource management, uncertainty, and interaction were all intact, but the designers now understood far better how to make a compelling environment. The game had grown up.
 
-## The second absence: Magic branches out, 2014–2026
+## My second absence: Magic branches out, 2014–2026
 
 The years after Theros changed Magic in other ways. The rules kept evolving, but nothing rivaled the arrival of the stack in 1999. The important changes were in community, formats, and the company's commercial strategy.
 
@@ -84,7 +84,7 @@ Cube grew the same way, from players rather than the publisher. It needs no stre
 
 By the time Foundations appeared, Magic held many identities at once: competitive sport, collectible hobby, casual social activity, and medium for player-made design. All of them were recognizably Magic. They did not all appeal to the same people.
 
-## The third encounter: Foundations and the search for an essential Magic, 2024–2026
+## My third encounter: Foundations and the search for an essential Magic, 2024–2026
 
 Foundations, released in November 2024, is a revealing response to all that accumulation. Core sets had long offered accessible collections of familiar cards and mechanics, but their role kept changing. Early ones mostly reprinted existing cards, setting a shared vocabulary and helping players gather useful pieces. Later ones added new cards and tried to excite experienced players as well as beginners. Then the core set disappeared, came back, and disappeared again.
 
@@ -102,7 +102,7 @@ Foundations arrived, though, in the middle of a commercial change that complicat
 
 For most of its history, Magic's fiction came from its own invented worlds, read through a color pie that was both a mechanical classification and a philosophical account of competing values. Universes Beyond brought in worlds from outside: The Lord of the Rings, Final Fantasy, Marvel, Teenage Mutant Ninja Turtles, Star Trek, and more. In 2025 its booster sets became legal in Standard, and by 2026 four of the year's seven major releases came from licensed worlds; the Star Trek set, which arrived that November, made the shift hard to ignore.
 
-Recognition and discovery are different experiences. When players first met Mercadian Masques's Rebels, the cards helped define what a Rebel was; a licensed character arrives with its meaning already in place, and the card becomes an interpretation of something known. For a player formed by Urza and Mercadia and later drawn back by Theros, this is a bigger departure than any rules change. The mechanics remain recognizable; the context around them has changed.
+Recognition and discovery are different experiences. When players first met Mercadian Masques's Rebels, the cards helped define what a Rebel was; a licensed character arrives with its meaning already in place, and the card becomes an interpretation of something known. For me, formed by Urza and Mercadia and later drawn back by Theros, this is a bigger departure than any rules change. The mechanics remain recognizable; the context around them has changed.
 
 ## What remains unchanged
 
@@ -110,7 +110,7 @@ Through all the changes between 1999 and 2026, Magic has kept something unusuall
 
 That is what makes Magic a game of ideas. Building a deck means seeing relationships among cards; playing it means understanding how those relationships shift as information arrives. No card has a fixed value apart from its context. A counterspell can decide a game against a late threat and be useless against an opponent who already controls the board. A creature that looks mediocre alone can become essential beside effects that reward its type or abilities. Good players know that a card's value is its role, and that the best play depends on the goal. The line most likely to win a tournament match may not be the most interesting one in a casual game, and a deck tuned for a known field may suit a mixed group of friends poorly. The rules say what is allowed; they do not say what makes a game satisfying.
 
-That tension has grown more visible as Magic split into formats, but it was there from the start. Constructed, Booster Draft, Sealed, Commander, Jumpstart, and Cube share most of one rules system, yet reward different skills and create different social games. A player returning after a long absence need not accept the whole modern apparatus or abandon the game. The system is now broad enough for selective participation, and that breadth is what lets a returning player pick a Magic.
+That tension has grown more visible as Magic split into formats, but it was there from the start. Constructed, Booster Draft, Sealed, Commander, Jumpstart, and Cube share most of one rules system, yet reward different skills and create different social games. Returning after a long absence, I need not accept the whole modern apparatus or abandon the game. The system is now broad enough for selective participation, and that breadth is what lets me pick a Magic.
 
 ## Three Magics, one invention
 
@@ -118,6 +118,6 @@ The three encounters do not trace a simple line of improvement. Publisher and pl
 
 Neither publisher nor players can settle the question, because the meaning of Magic lives in the relationship between the system and the people who choose to play it, not in the publisher's rules, card choices, or release schedule. One group finds its ideal Magic in the escalating power and broken combinations of Urza's Saga. Another prefers the coordinated mythology of Theros. Others value multiplayer negotiation, competitive precision, intricate drafts, or the freedom to build their own card pools. These are different answers to what the game is for.
 
-The person returning in 2026 has one advantage over the person who first met Urza's Legacy in 1999: the ability to tell the game's essential pleasures from the circumstances in which they were first found. The first encounter meant taking Magic largely as it was. The second showed what it had become. The third allows a deliberate choice. A player can now do the work Sixth Edition and Foundations did: separate lasting principles from accumulated clutter.
+Returning in 2026, I have one advantage over the player I was when I first met Urza's Legacy in 1999: the ability to tell the game's essential pleasures from the circumstances in which they were first found. My first encounter meant taking Magic largely as it was. The second showed what it had become. The third allows a deliberate choice. I can now do the work Sixth Edition and Foundations did: separate lasting principles from accumulated clutter.
 
 In 1999, the great discovery was that a deck of cards could set its own rules of engagement. In 2026, it is that players can set the environment in which those decks mean something. Magic began by giving players the power to build their own strategies; its later history has given them the power to build their own experience of the game. That freedom will outlast any expansion, universe, or commercial release, and it is a demanding one, because it hands players a question no designer can answer for them: not only how to win at Magic, but which Magic is worth playing.
