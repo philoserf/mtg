@@ -20,6 +20,7 @@ All commands use Task (Taskfile.yml). Run `task` or `task help` to see available
 - **Layouts**: hand-rolled, no theme. `baseof.html` owns `<main id="main">`; templates override the `main-class` block.
 - **Home page**: `params.home.featured` and `params.home.startHere` are `pageRef` lists resolved by `layouts/partials/resolve-pagerefs.html`, which fails the strict build on a broken ref. With no `featured`, the newest post is featured; with no `startHere`, the section is left out.
 - **Shortcodes**: `callout` and `mermaid`, which `publish.py` emits for Obsidian callouts and mermaid fences.
+- **Math**: `layouts/partials/math.html` loads KaTeX on posts with `math: true`. Goldmark passes `$$…$$` and `\[…\]` blocks through untouched (`markup.goldmark.extensions.passthrough`), so escapes like `\%` survive; inline `$…$` is not passed through, because prices in prose would pair up, so inline math must avoid backslash-punctuation escapes.
 - **Generated text files**: `robots.txt`, `site.webmanifest`, `llms.txt` render from `layouts/` via custom output formats on the home page.
 - **Theme colors**: `params.themeColor` must match `--background-color` in `assets/css/style.css`.
 
