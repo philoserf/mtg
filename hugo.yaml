@@ -10,6 +10,17 @@ enableGitInfo: true
 # content changes, while posts omit it and fall back to the last commit.
 frontmatter:
   lastmod: [lastmod, ":git", date, publishDate]
+# Display math passes through Goldmark untouched, so LaTeX escapes like \% and \\
+# reach KaTeX (layouts/partials/math.html, loaded on posts with math: true).
+# Inline $ is left out: prices in prose would pair up as delimiters.
+markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [["$$", "$$"], ['\[', '\]']]
+          inline: [['\(', '\)']]
 enableRobotsTXT: true
 taxonomies: {} # intentionally empty to disable tags and categories
 
