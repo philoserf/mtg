@@ -1,7 +1,7 @@
 ---
 title: A history of Magic The Gathering rules changes
 description: In 1999 Magic's rules gained a stack; in 2009 they lost part of it. Both overhauls were accused of dumbing the game down. What was each one trying to fix?
-date: 2026-12-29
+date: 2026-11-17
 ---
 
 Magic's rules have had two overhauls, and they pushed in opposite directions. Classic Sixth Edition in 1999 added machinery, rebuilding the timing system around the stack; Magic 2010 took machinery out, cutting the parts players kept getting wrong. Both were accused of dumbing the game down, and both gave the same answer. Everything else between the 1993 rulebook and the November 2026 Comprehensive Rules is smaller: steady cleanup, renamed terms, and rules for each new set. Today's rules in plain language are in [Magic The Gathering comprehensive rules, paraphrased](/posts/magic-the-gathering-comprehensive-rules-paraphrased/).

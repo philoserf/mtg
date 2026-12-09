@@ -1,7 +1,7 @@
 ---
 title: "History of in-person constructed Magic: The Gathering"
 description: In 2015, 7,551 players filled a Las Vegas hall for one Grand Prix. Five years later the Grand Prix was gone. Where did paper Magic's competitive life go, and what came back?
-date: 2027-02-23
+date: 2027-02-16
 ---
 
 Constructed play is Magic played with a deck you built in advance from your own collection, as against Limited, where you build from packs opened on the spot. In person means paper cards across a table: the kitchen table, the store, the convention hall. Between the first house rules and the 2026 season, the way that play was organized was built, torn down, and rebuilt, and the place most of it happens moved from the tournament floor to the Commander table.

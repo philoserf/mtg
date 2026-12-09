@@ -1,7 +1,7 @@
 ---
 title: "Magic: The Gathering comprehensive rules, paraphrased"
 description: Covers the golden rules, turn structure, the stack and priority, layers, state-based actions, new keywords like blight and sneak, preparation cards, and multiplayer formats including Commander.
-date: 2026-12-15
+date: 2026-11-03
 ---
 
 _A casual paraphrase of the Magic: The Gathering Comprehensive Rules, effective November 6, 2026: 313 pages, compressed to one sitting._
