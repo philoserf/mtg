@@ -1,6 +1,6 @@
 ---
-description: Black Lotus is still legal in one Magic format. The others draw the line somewhere later. Where each line falls decides what a deck costs, how long it lasts, and what it can do.
 title: "Magic: The Gathering's constructed formats"
+description: Black Lotus is still legal in one Magic format. The others draw the line somewhere later. Where each line falls decides what a deck costs, how long it lasts, and what it can do.
 date: 2026-10-13
 ---
 

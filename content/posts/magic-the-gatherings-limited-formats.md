@@ -1,6 +1,6 @@
 ---
-description: At a prerelease, nobody brings a deck. Everyone opens packs and builds one on the spot. Nine formats run on that idea, so what changes from one to the next?
 title: "Magic: The Gathering's limited formats"
+description: At a prerelease, nobody brings a deck. Everyone opens packs and builds one on the spot. Nine formats run on that idea, so what changes from one to the next?
 date: 2026-10-20
 ---
 
