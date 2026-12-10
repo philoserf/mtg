@@ -41,7 +41,8 @@ params:
 
   home:
     headline: "Magic, played on paper"
-    startHereIntro: "Where to begin if you are coming back to the game."
+    heroCopy: "Its history, its formats, and how to come back to it."
+    startHereIntro: "Where to begin if you're coming back to the game."
     featured:
       - pageRef: /posts/magic-the-gathering-grows-richer-but-harder-to-navigate
     # No startHere list yet: index.html leaves out Start here until
