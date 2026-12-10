@@ -1,6 +1,6 @@
 ---
-description: Commander began as a variant players made up for themselves. Now much of the game is played that way. What other formats have players built, and why do they keep building them?
 title: "Magic: The Gathering's community formats"
+description: Commander began as a variant players made up for themselves. Now much of the game is played that way. What other formats have players built, and why do they keep building them?
 date: 2026-10-27
 ---
 
