@@ -25,6 +25,8 @@ enableRobotsTXT: true
 taxonomies: {} # intentionally empty to disable tags and categories
 
 params:
+  # Where content/ is served as plain markdown: each page's rel=alternate link, and llms.txt
+  markdownSource: "https://raw.githubusercontent.com/philoserf/mtg/main/content/"
   author: "Mark Ayers"
   since: 2026
   description: "Notes on Magic: The Gathering played with cards on a table: its history, its formats, and how to come back to it."
