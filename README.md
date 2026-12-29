@@ -28,7 +28,7 @@ task deploy  # build and deploy by hand; pushes to main deploy on their own
 
 ## Publishing
 
-Posts are dated Tuesdays, or another day when a piece needs it, and go live on their date: the Worker's daily 09:00 UTC cron POSTs its deploy hook (the secret `DEPLOY_HOOK`), which rebuilds the site so a future-dated post appears.
+Posts are dated Tuesdays and Thursdays, or another day when a piece needs it, and go live on their date: the Worker's daily 09:00 UTC cron POSTs its deploy hook (the secret `DEPLOY_HOOK`), which rebuilds the site so a future-dated post appears.
 
 ### Cloudflare settings
 
