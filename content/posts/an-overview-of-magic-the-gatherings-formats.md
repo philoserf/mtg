@@ -30,7 +30,7 @@ Each player opens six packs and builds from that pool alone. Nobody competes for
 
 ## Choosing where to return
 
-I started in the middle of the Urza block, with cards on the table reaching back to Exodus, played through Classic Sixth Edition and Mercadian Masques, came back during Theros, and am returning now. Beyond Standard and the Limited staples, four formats stand out for me.
+I started at the end of the Urza block, with cards on the table reaching back to Exodus, played through Classic Sixth Edition and Mercadian Masques, came back during Theros, and am returning now. Beyond Standard and the Limited staples, four formats stand out for me.
 
 ### Premodern: recover the game I knew
 
