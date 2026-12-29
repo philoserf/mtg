@@ -1,0 +1,412 @@
+---
+title: Foundations cube
+description: "A 360-card singleton cube built only from Magic: The Gathering Foundations for eight drafters, with ten two-color lanes and their signpost gold cards, and the full list by color: 56 per color, 39 gold, 20 colorless, and 21 lands."
+date: 2027-02-09
+---
+
+This is a 360-card singleton cube built only from Magic: The Gathering Foundations (FDN), for eight players drafting three 15-card packs. Players add their own basic lands.
+
+I built it in November 2026 from Scryfall's Foundations list. It holds 56 cards in each color, 39 gold cards, 20 colorless cards, and 21 lands: the ten lifegain duals, the ten Temples, and Evolving Wilds. The gold section counts Mystical Teachings, a blue instant whose flashback costs black, because it plays as a blue-black card. Left out are the Guildgates and utility lands, Muldrotha and Progenitus, Ramos, four two-color cards (Dryad Militant, Ovika, Prime Speaker Zegana, and Teach by Example), and the narrowest or weakest cards in each color and among the artifacts, at every rarity.
+
+## Draft lanes
+
+Each color pair has three or four gold signpost cards.
+
+- White-blue fliers: Empyrean Eagle, Cloudblazer, Kykar, Drogskol Reaver.
+- Blue-black card draw and graveyard: Dreadwing Scavenger, Consuming Aberration, Mystical Teachings.
+- Black-red sacrifice and raid: Perforating Artist, Garna, Alesha, Immersturm Predator.
+- Red-green big power: Ruby, Halana and Alena, Ashroot Animist, Savage Ventmaw.
+- Green-white +1/+1 counters and go-wide: Good-Fortune Unicorn, Anthem of Champions, Wilt-Leaf Liege, Unflinching Courage.
+- White-black lifegain: Fiendish Panda, Elenda, Ayli, Mortify.
+- Blue-red spells: Balmor, Enigma Drake, Niv-Mizzet, Thousand-Year Storm.
+- Black-green morbid and removal: Wardens of the Cycle, Lathril, Maelstrom Pulse, Deadly Brew.
+- Red-white attackers: Swiftblade Vindicator, Heroic Reinforcements, Boros Charm, Aurelia.
+- Green-blue +1/+1 counters and ramp: Zimone, Tatyova, Trygon Predator, Koma.
+
+## White (56)
+
+- Elspeth's Smite
+- Healer's Hawk
+- Joust Through
+- Savannah Lions
+- Ajani's Pridemate
+- Bishop's Soldier
+- Cathar Commando
+- Charming Prince
+- Dawnwing Marshal
+- Giada, Font of Hope
+- Hare Apparent
+- Helpful Hunter
+- Knight of Grace
+- Leonin Skyhunter
+- Pacifism
+- Resolute Reinforcements
+- Skyknight Squire
+- Sun-Blessed Healer
+- Valorous Stance
+- Ajani, Caller of the Pride
+- Angel of Vitality
+- Arahbo, the First Fang
+- Banishing Light
+- Cat Collector
+- Crusader of Odric
+- Dauntless Veteran
+- Dazzling Angel
+- Inspiring Overseer
+- Inspiring Paladin
+- Linden, the Steadfast Queen
+- Make Your Move
+- Mentor of the Meek
+- Mischievous Pup
+- Prideful Parent
+- Stasis Snare
+- Stroke of Midnight
+- Angelic Destiny
+- Day of Judgment
+- Exemplar of Light
+- Felidar Retreat
+- Felidar Savior
+- Jazal Goldmane
+- Prayer of Binding
+- Release the Dogs
+- Squad Rallier
+- Twinblade Paladin
+- Vanguard Seraph
+- Angelic Edict
+- Herald of Faith
+- Luminous Rebuke
+- Lyra Dawnbringer
+- Regal Caracal
+- Serra Angel
+- Syr Alin, the Lion's Claw
+- Ancestor Dragon
+- Guarded Heir
+
+## Blue (56)
+
+- An Offer You Can't Refuse
+- Dive Down
+- Opt
+- Spectral Sailor
+- Unsummon
+- Witness Protection
+- Brineborn Cutthroat
+- Burrog Befuddler
+- Chart a Course
+- Drake Hatcher
+- Eaten by Piranhas
+- Elementalist Adept
+- Essence Scatter
+- Harbinger of the Tides
+- Into the Roil
+- Mischievous Mystic
+- Mystic Archaeologist
+- Negate
+- Strix Lookout
+- Think Twice
+- Cephalid Inkmage
+- Corsair Captain
+- Erudite Wizard
+- Exclusion Mage
+- Faebloom Trick
+- Imprisoned in the Moon
+- Inspiration from Beyond
+- Kaito, Cunning Infiltrator
+- Kiora, the Rising Tide
+- Mocking Sprite
+- Quick Study
+- Refute
+- Starlight Snare
+- Storm Fleet Spy
+- Aetherize
+- Bigfin Bouncer
+- Clinquant Skymage
+- High Fae Trickster
+- Homunculus Horde
+- Lightshell Duo
+- Micromancer
+- Sphinx of Forgotten Lore
+- Uncharted Voyage
+- Arcane Epiphany
+- Archmage of Runes
+- Icewind Elemental
+- Shipwreck Dowser
+- Skyship Buccaneer
+- Voracious Greatshark
+- Arcanis the Omnipotent
+- Confiscate
+- Curator of Destinies
+- Grappling Kraken
+- River's Rebuke
+- Sphinx of the Final Word
+- Tolarian Terror
+
+## Black (56)
+
+- Eaten Alive
+- Infestation Sage
+- Stab
+- Vampiric Rites
+- Burglar Rat
+- Cemetery Recruitment
+- Dread Summons
+- Exsanguinate
+- Feed the Swarm
+- Gatekeeper of Malakir
+- Kalastria Highborn
+- Knight of Malice
+- Macabre Waltz
+- Moment of Craving
+- Nullpriest of Oblivion
+- Reassembling Skeleton
+- Sanguine Syphoner
+- Vampire Gourmand
+- Vampire Interloper
+- Vengeful Bloodwitch
+- Zul Ashur, Lich Lord
+- Crow of Dark Tidings
+- Death Baron
+- Gutless Plunderer
+- Hero's Downfall
+- Infernal Vessel
+- Marauding Blight-Priest
+- Midnight Reaper
+- Phyrexian Arena
+- Seeker's Folly
+- Stromkirk Bloodthief
+- Tribute to Hunger
+- Vampire Nighthawk
+- Vampire Spawn
+- Bake into a Pie
+- Billowing Shriekmass
+- Crypt Feaster
+- Deadly Plot
+- Desecration Demon
+- Driver of the Dead
+- Revenge of the Rats
+- Skeleton Archer
+- Soul-Shackled Zombie
+- Suspicious Shambler
+- Vile Entomber
+- Zombify
+- Bloodthirsty Conqueror
+- Bloodtithe Collector
+- High-Society Hunter
+- Tragic Banshee
+- Vampire Soulcaller
+- Arbiter of Woe
+- Liliana, Dreadhorde General
+- Maalfeld Twins
+- Massacre Wurm
+- Rune-Scarred Demon
+
+## Red (56)
+
+- Boltwave
+- Burst Lightning
+- Dragonmaster Outcast
+- Fanatical Firebrand
+- Abrade
+- Axgard Cavalry
+- Bulk Up
+- Courageous Goblin
+- Dragon Fodder
+- Firebrand Archer
+- Goblin Negotiation
+- Heartfire Immolator
+- Impact Tremors
+- Obliterating Bolt
+- Scorching Dragonfire
+- Searslicer Goblin
+- Thrill of Possibility
+- Viashino Pyromancer
+- Ball Lightning
+- Brazen Scourge
+- Crackling Cyclops
+- Dropkick Bomber
+- Electroduplicate
+- Fiery Annihilation
+- Firespitter Whelp
+- Flamewake Phoenix
+- Goblin Boarders
+- Goblin Smuggler
+- Goblin Surprise
+- Guttersnipe
+- Seismic Rupture
+- Seize the Spoils
+- Slagstorm
+- Taurean Mauler
+- Battle-Rattle Shaman
+- Battlesong Berserker
+- Involuntary Employment
+- Krenko, Mob Boss
+- Redcap Gutter-Dweller
+- Sower of Chaos
+- Spitfire Lagac
+- Strongbox Raider
+- Volley Veteran
+- Dragon Trainer
+- Gorehorn Raider
+- Hoarding Dragon
+- Incinerating Blast
+- Rapacious Dragon
+- Twinflame Tyrant
+- Etali, Primal Storm
+- Lathliss, Dragon Queen
+- Rite of the Dragoncaller
+- Shivan Dragon
+- Chandra, Flameshaper
+- Drakuseth, Maw of Flames
+- Terror of Mount Velus
+
+## Green (56)
+
+- Bushwhack
+- Llanowar Elves
+- Mild-Mannered Librarian
+- Primal Might
+- Snakeskin Veil
+- Wildwood Scourge
+- Bite Down
+- Druid of the Cowl
+- Dwynen's Elite
+- Gnarlid Colony
+- Scavenging Ooze
+- Thornweald Archer
+- Wary Thespian
+- Wildborn Preserver
+- Ambush Wolf
+- Beast-Kin Ranger
+- Broken Wings
+- Eager Trufflesnout
+- Elvish Archdruid
+- Felling Blow
+- Fierce Empath
+- Garruk's Uprising
+- Imperious Perfect
+- Inspiring Call
+- Loot, Exuberant Explorer
+- Mossborn Hydra
+- Predator Ooze
+- Reclamation Sage
+- Spinner of Souls
+- Springbloom Druid
+- Sylvan Scavenging
+- Thrashing Brontodon
+- Cackling Prowler
+- Dwynen, Gilt-Leaf Daen
+- Elvish Regrower
+- Gnarlback Rhino
+- Surrak, the Hunt Caller
+- Treetop Snarespinner
+- Vizier of the Menagerie
+- Wildheart Invoker
+- Elfsworn Giant
+- Heroes' Bane
+- Needletooth Pack
+- Overrun
+- Tajuru Pathwarden
+- Vivien Reid
+- Affectionate Indrik
+- Aggressive Mammoth
+- Apothecary Stomper
+- Biogenic Upgrade
+- Joraga Invocation
+- Primeval Bounty
+- Quilled Greatwurm
+- Rampaging Baloths
+- Pelakka Wurm
+- Ghalta, Primal Hunger
+
+## Gold (39)
+
+- Anthem of Champions
+- Ayli, Eternal Pilgrim
+- Balmor, Battlemage Captain
+- Boros Charm
+- Deadly Brew
+- Ruby, Daring Tracker
+- Swiftblade Vindicator
+- Alesha, Who Laughs at Fate
+- Dreadwing Scavenger
+- Empyrean Eagle
+- Enigma Drake
+- Good-Fortune Unicorn
+- Maelstrom Pulse
+- Mortify
+- Perforating Artist
+- Trygon Predator
+- Unflinching Courage
+- Ashroot Animist
+- Elenda, Saint of Dusk
+- Fiendish Panda
+- Garna, Bloodfist of Keld
+- Halana and Alena, Partners
+- Heroic Reinforcements
+- Immersturm Predator
+- Kykar, Zephyr Awakener
+- Lathril, Blade of the Elves
+- Mystical Teachings
+- Wardens of the Cycle
+- Wilt-Leaf Liege
+- Zimone, Paradox Sculptor
+- Cloudblazer
+- Consuming Aberration
+- Tatyova, Benthic Druid
+- Aurelia, the Warleader
+- Niv-Mizzet, Visionary
+- Savage Ventmaw
+- Thousand-Year Storm
+- Drogskol Reaver
+- Koma, World-Eater
+
+## Colorless (20)
+
+- Basilisk Collar
+- Goblin Firebomb
+- Gleaming Barrier
+- Goldvein Pick
+- Mazemind Tome
+- Quick-Draw Katana
+- Ravenous Amulet
+- Swiftfoot Boots
+- Three Tree Mascot
+- Adaptive Automaton
+- Burnished Hart
+- Cultivator's Caravan
+- Heraldic Banner
+- Hedron Archive
+- Juggernaut
+- Leyline Axe
+- Solemn Simulacrum
+- Steel Hellkite
+- Meteor Golem
+- Sire of Seven Deaths
+
+## Lands (21)
+
+- Bloodfell Caves
+- Blossoming Sands
+- Dismal Backwater
+- Evolving Wilds
+- Jungle Hollow
+- Rugged Highlands
+- Scoured Barrens
+- Swiftwater Cliffs
+- Temple of Abandon
+- Temple of Deceit
+- Temple of Enlightenment
+- Temple of Epiphany
+- Temple of Malady
+- Temple of Malice
+- Temple of Mystery
+- Temple of Plenty
+- Temple of Silence
+- Temple of Triumph
+- Thornwood Falls
+- Tranquil Cove
+- Wind-Scarred Crag
+
+Sources:
+
+- Scryfall, [_Foundations (FDN)_](https://scryfall.com/sets/fdn)
