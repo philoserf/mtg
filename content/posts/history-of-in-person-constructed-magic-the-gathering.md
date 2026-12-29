@@ -20,7 +20,7 @@ The Pro Tour began in February 1996 in New York, invitation-only, with cash priz
 
 Extended arrived in 1997 as a middle format, a few more years of sets than Standard with its own banned list, so that rotation did not strand a whole collection. Block Constructed, limited to one block, ran alongside it on the Pro Tour for a decade.
 
-The late nineties also taught the game what constructed play could do to itself. Urza's Saga and its sequels produced "Combo Winter" of 1998 to 1999, decks that won on the second turn, and the DCI banned a run of cards within months. The Sixth Edition rules of 1999 rewrote the game's timing to make tournament play consistent, introducing the stack.
+The late nineties also taught the game what constructed play could do to itself. Urza's Saga and its sequels produced the "Combo Winter" of 1998 to 1999, with decks that won on the second turn, and the DCI banned a run of cards within months. The Sixth Edition rules of 1999 rewrote the game's timing to make tournament play consistent, introducing the stack.
 
 ## The store becomes the center (2000 to 2010)
 
@@ -44,7 +44,7 @@ Then the top tier changed shape. In 2019 the Pro Tour was renamed the Mythic Cha
 
 The pandemic ended it. The last MagicFests ran in early March 2020, the Players Tour was canceled, stores closed, and for two years sanctioned paper play was close to nothing. Wizards used the gap to dissolve the leagues.
 
-What came back in 2022 was a paper ladder again. Regional Championship Qualifiers (RCQs) in stores feed Regional Championships, run by regional organizers across the world, which feed a reinstated Pro Tour; the first of the new series, Pro Tour Phyrexia, was played in February 2023. Grand Prix did not return. In their place came MagicCons, a few large conventions a year that host the Pro Tour and side events, starting with MagicCon: Philadelphia in February 2023, home of Pro Tour Phyrexia. The World Championship now closes each season.
+What came back in 2022 was a paper ladder again. Regional Championship Qualifiers (RCQs) in stores feed Regional Championships, run by regional organizers across the world, which feed a reinstated Pro Tour; the first of the new series, Pro Tour Phyrexia, was played in February 2023. Grand Prix did not return. In their place came MagicCons, a few large conventions a year that host the Pro Tour and side events, starting with MagicCon: Philadelphia, home of Pro Tour Phyrexia. The World Championship now closes each season.
 
 ## Standard revived, Commander remade (2023 to 2026)
 

@@ -22,7 +22,7 @@ The sets from Magic's own worlds worth buying into, newest first:
 - Lorwyn Eclipsed, released January 23, 2026.
 - Foundations, the core set for new players, legal in Standard until at least 2029.
 
-Standard rotates on January 29, 2027, and drops Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow, and Duskmourn. Sealed product from those six is fine for drafting at the kitchen table, and often discounted, but their rares are no longer Standard cards. Every set in the list above stays: the three 2026 sets until the first set of 2029, and Foundations until at least 2029.
+Standard rotates on January 29, 2027, and drops Wilds of Eldraine, The Lost Caverns of Ixalan, Murders at Karlov Manor, Outlaws of Thunder Junction, Bloomburrow, and Duskmourn. Sealed product from those six is fine for drafting at the kitchen table, and often discounted, but their rares stop being Standard cards that day. Every set in the list above stays: the three 2026 sets until the first set of 2029, and Foundations until at least 2029.
 
 ## The sets in brief
 

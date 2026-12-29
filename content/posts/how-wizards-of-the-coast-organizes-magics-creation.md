@@ -74,7 +74,7 @@ Play Design brings competitive experience and systematic playtesting into the pr
 
 They matter because a design can succeed aesthetically and mechanically and still fail competitively. Play Design looks at what happens once players start optimizing.
 
-Wizards runs two testing environments. The **Future Future League (FFL)** simulates future Standard metagames with unreleased cards: the team builds decks, explores combinations, and tries to find what competitive players will find. The **Casual Play League (CPL)** tests casual and multiplayer play, especially Commander, and cares less about win rates than about whether cards and mechanics make for satisfying games.
+Wizards runs two testing environments. The Future Future League (FFL) simulates future Standard metagames with unreleased cards: the team builds decks, explores combinations, and tries to find what competitive players will find. The Casual Play League (CPL) tests casual and multiplayer play, especially Commander, and cares less about win rates than about whether cards and mechanics make for satisfying games.
 
 Neither can catch every combination players will discover. The ongoing banned-and-restricted process is the evidence that Magic's design has to keep adapting after publication.
 
@@ -120,7 +120,7 @@ That is how a set with dozens of illustrators and writers can still feel like on
 
 ## The Council of Colors
 
-One of Magic's more distinctive institutions is the **Council of Colors**, founded in 2015 to protect the conceptual and mechanical integrity of the five colors and of colorless cards. Its members review sets for misassigned colors, shifts in established strengths and weaknesses, unintended overlap between colors, long-term damage to the color pie, and departures from each color's philosophy.
+One of Magic's more distinctive institutions is the Council of Colors, founded in 2015 to protect the conceptual and mechanical integrity of the five colors and of colorless cards. Its members review sets for misassigned colors, shifts in established strengths and weaknesses, unintended overlap between colors, long-term damage to the color pie, and departures from each color's philosophy.
 
 Rosewater and Mark Gottlieb oversee the council, with a counselor assigned to each color. As of August 2024, the counselors were:
 
@@ -141,7 +141,7 @@ Some people who work on Magic never touch a mechanic or a piece of art. The tabl
 
 ### Why as-fan matters here
 
-As-fan is more than a design number. It drives printing sheets, rarity distributions, booster collation, Limited play, how visible a mechanic is, and how consistently archetypes come together. If a designer wants a mechanic to show up 1.5 times per booster on average, Set Design works out the distribution of cards and rarities, and the product and production specialists make sure the physical boosters deliver it.
+As-fan, the average number of a given kind of card in a booster, is more than a design number. It drives printing sheets, rarity distributions, booster collation, Limited play, how visible a mechanic is, and how consistently archetypes come together. If a designer wants a mechanic to show up 1.5 times per booster on average, Set Design works out the distribution of cards and rarities, and the product and production specialists make sure the physical boosters deliver it.
 
 The product is part of the game system. Industrial production is wired directly into the experience of play, and the rules, the math, the printing, and the distribution can't be designed in isolation from one another.
 

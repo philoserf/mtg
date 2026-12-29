@@ -4,7 +4,7 @@ description: Eight players, three packs each, and 42 picks. The deck you end wit
 date: 2027-01-19
 ---
 
-How to play a booster draft and build the deck it leads to. The principles hold from set to set; each set's archetypes change the details. For where draft sits among the formats, see [An overview of Magic The Gathering's formats](/posts/an-overview-of-magic-the-gatherings-formats/).
+This is how to play a booster draft and build the deck it leads to. The principles hold from set to set; each set's archetypes change the details. For where draft sits among the formats, see [An overview of Magic The Gathering's formats](/posts/an-overview-of-magic-the-gatherings-formats/).
 
 ## The shape of a draft
 
@@ -20,7 +20,7 @@ Draft backward from the finished deck. A typical limited deck is:
 - Two colors. A third color is a splash of one to three cards, backed by at least three sources of that color.
 - 15 to 17 creatures. Limited games are won on the board, and creatures are how you hold it.
 - A curve. About one or two one-drops, five or six two-drops, four or five three-drops, three or four four-drops, two or three five-drops, and one or two cards above that. The two-drops matter most: a deck that does nothing until turn three falls behind.
-- Removal. Three to five ways to kill or neutralize a creature is a good deck; more is better.
+- Removal. Three to five ways to kill or neutralize a creature make a good deck; more is better.
 - A way to win. Evasion (flying, menace, trample), a bomb, or cards that work together to outgrow the opponent.
 
 ## Picking
