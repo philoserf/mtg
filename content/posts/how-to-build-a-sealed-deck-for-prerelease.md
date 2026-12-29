@@ -12,7 +12,7 @@ You open six Booster Packs, 84 cards in all, and build a deck of at least 40 car
 
 ## How sealed differs from draft
 
-- More bombs. Six packs hold at least six rares or mythics, and the Prerelease Pack adds one more, so a sealed pool usually has one or two cards that win games, and so do your opponents'.
+- More bombs. Six packs hold at least six rares or mythics, and the Prerelease Pack adds one more, so a sealed pool usually has one or two cards that win games, and so do your opponents' pools.
 - Looser decks. No one passes you the cards your archetype needs, so decks are built on raw card quality more than on a plan.
 - Slower games. Decks are less focused and have fewer cheap creatures. Card advantage, big creatures, and removal gain value; fast aggression loses some.
 - Removal is precious. You can't take it early, so count what you have and favor the colors that hold it.
@@ -20,7 +20,7 @@ You open six Booster Packs, 84 cards in all, and build a deck of at least 40 car
 ## Building from the pool
 
 1. Sort by color. Lay out each color, with gold, colorless, and lands in their own piles.
-2. Count playables and removal in each color. Not every card; the ones you would put in a deck.
+2. Count playables and removal in each color. Count only the cards you would put in a deck.
 3. Find the bombs. Note which colors they pull you toward.
 4. Pick two colors. Usually the two deepest, unless a bomb or a pile of removal argues for a weaker color.
 5. Weigh a splash. A third color earns a splash only for a bomb or premium removal, and only with fixing: dual lands, a land that fetches basics, or mana creatures. One or two splashed cards, three or more sources.

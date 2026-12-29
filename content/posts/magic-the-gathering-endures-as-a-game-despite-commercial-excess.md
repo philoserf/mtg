@@ -1,6 +1,6 @@
 ---
 title: "Magic: The Gathering endures as a game despite commercial excess"
-description: Magic made $1.7 billion in 2025, and its newest Commander decks cost $74.99. The game is thriving. How much of what made it worth playing can survive a company this determined to sell?
+description: Magic made $1.7 billion in 2025, and its Marvel Commander decks cost $74.99. The game is thriving. How much of what made it worth playing can survive a company this determined to sell?
 date: 2027-01-28
 ---
 
