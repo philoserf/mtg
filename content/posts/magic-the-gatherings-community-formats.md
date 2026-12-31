@@ -26,13 +26,13 @@ Commander rewards what duels don't: table politics and negotiation, expressive d
 
 #### Commander brackets
 
-Commander uses five brackets to signal what kind of game a deck is built for:
+Commander uses five brackets, renamed and redrawn in December 2026, to signal what kind of game a deck is built for:
 
 1. Exhibition: strongly themed decks, deliberately low-powered.
-2. Core: ordinary social Commander.
-3. Upgraded: more focused, more powerful casual decks.
-4. Optimized: highly efficient, powerful decks.
-5. cEDH: competitive Commander, built to play optimally and win.
+2. Battlecruiser: longer games that build slowly, with little early pressure.
+3. Clash: stronger, more consistent decks with more disruption.
+4. High-Power: explosive, well-tuned decks, a step short of the strongest possible.
+5. Unlimited: the strongest decks players can build, competitive Commander (cEDH) among them.
 
 These are tiers within one format. The system also names especially strong cards as _Game Changers_, which shape deckbuilding expectations and where a deck lands.
 
