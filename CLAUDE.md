@@ -16,6 +16,8 @@ All commands use Task (Taskfile.yml). Run `task` or `task help` to see available
 
 ## Architecture
 
+Read [docs/adr/](docs/adr/) before proposing architectural changes. For a new decision, follow the existing records in style and structure, with the next four-digit number and a lowercase, hyphenated filename.
+
 - **Config**: hugo.yaml. `enableGitInfo: true`: posts omit `lastmod` and fall back to the git date of their last change.
 - **Layouts**: hand-rolled, no theme. `baseof.html` owns `<main id="main">`; templates override the `main-class` block.
 - **Home page**: `params.home.featured` and `params.home.startHere` are `pageRef` lists resolved by `layouts/partials/resolve-pagerefs.html`, which fails the strict build on a broken ref. With no `featured`, the newest post is featured; with no `startHere`, the section is left out.
