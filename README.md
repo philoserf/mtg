@@ -14,6 +14,8 @@ Layouts, styles, Taskfile, and the Workers build come from [philoserf/sandbox](h
 - `index.html` leaves out Start here until `params.home.startHere` names posts
 - `bunfig.toml` excludes `content/posts/`, as `site` does
 
+See the [architectural decision records](docs/adr/) for why the site works this way.
+
 ## Tasks
 
 ```bash
